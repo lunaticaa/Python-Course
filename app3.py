@@ -1,3 +1,4 @@
+import math
 course = "pytHon prograMMing"
 upper_case = course.upper()
 lower_case = course.lower()
@@ -25,3 +26,9 @@ print(10 * 3)
 print(10 // 3)
 print(10 % 3)
 print(10 ** 3)
+
+print(round(2.9))
+print(abs(-2.9))
+
+ceil_num = math.ceil(2.2)
+print(ceil_num)
