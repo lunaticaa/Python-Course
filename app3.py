@@ -11,3 +11,9 @@ print(course2.strip)
 print(course.find("pro"))
 print(course.replace("p", "j"))
 print("pro" in course)
+print("swift" not in course)
+
+# 3 types of numbers
+x = 1
+x = 1.9
+x = 1 + 2j
