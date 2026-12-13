@@ -1,4 +1,4 @@
-age = 22
+age = 12
 # if age >= 18:
 #     message = "Eligible"
 # else:
