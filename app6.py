@@ -10,4 +10,6 @@ if temprature > 30:
     print("Drink water")
 elif temprature > 20:
     print("it's nice")
+else:
+    print("it's cold")
 print("Done")
