@@ -32,3 +32,7 @@ print(abs(-2.9))
 
 ceil_num = math.ceil(2.2)
 print(ceil_num)
+
+
+x = input("x: ")
+y = x + 1
