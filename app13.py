@@ -6,4 +6,11 @@ while number > 0:
 command = ""
 while command.lower() != "quit":
     command = input(">")
-    print("ECHO",)
+    print("ECHO", command)
+
+# same code
+while True:
+    command = input(">")
+    print("ECHO", command)
+    if command.lower == "quit":
+        break
