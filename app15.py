@@ -10,4 +10,5 @@ def greet_2(name):
 
 
 message = greet_2("Amir")
-
+file = open("content.txt", "w")
+file.write(message)
